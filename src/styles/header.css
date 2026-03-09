@@ -1,0 +1,99 @@
+.header {
+  background: linear-gradient(90deg, #0f0f0f, #1a1a1a);
+  border-bottom: 1px solid #2a2a2a;
+}
+
+.header-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 80px;
+}
+
+/* Título do site */
+.header h1 {
+  font-size: 24px;
+  font-weight: bold;
+  color: #efedf1; 
+}
+
+/* Menu */
+.header nav {
+  display: flex;
+  gap: 24px;
+}
+
+.header nav a {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 500;
+  position: relative;
+  padding-bottom: 2px;
+}
+
+
+.header nav a:hover::after {
+  width: 100%;
+}
+
+.header nav {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+
+.cart-link {
+  position: relative; 
+  cursor: pointer;
+  font-size: 22px;
+  margin-left: 16px;
+  display: inline-flex;
+  align-items: center;
+}
+
+.cart-link:hover {
+  transform: scale(1.2);
+}
+
+.cart-badge {
+  position: absolute;
+  top: -8px;
+  right: -12px;
+  background: red;
+  color: white;
+  font-size: 11px;
+  font-weight: bold;
+  padding: 2px 6px;
+  border-radius: 50%;
+  line-height: 1;
+  box-shadow: 0 0 6px rgba(255, 0, 0, 0.8);
+}
+
+.cart-item {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 20px;
+  padding: 10px;
+  border: 2px solid black;
+  box-shadow: 0 0 15px rgb(0, 236, 236);
+}
+
+.cart-item img {
+  width: 90px;
+  height: 120px;
+  object-fit: cover; 
+  flex-shrink: 0;    
+}
+
+.cart-total {
+  font-size: 28px;
+}
+
+.cart-page {
+  max-width: 900px;
+  margin: 0 auto;   
+  padding: 20px 20px;
+  }
+

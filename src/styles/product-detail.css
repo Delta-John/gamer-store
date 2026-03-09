@@ -1,0 +1,268 @@
+/* PÁGINA DETALHES */
+.product-detail {
+  max-width: 1600px;   
+  margin: 0 auto;
+  padding-bottom: 80px;
+}
+
+/* TOPO */
+.product-top {
+  display: flex;
+  gap: 50px;
+}
+
+/* CAPA GRANDE */
+.product-cover {
+  width: 430px;
+  height: 610px;
+  object-fit: cover; 
+  flex-shrink: 19;  
+}
+
+/* INFO */
+.product-info {
+  flex: 1;
+}
+
+.product-info h1 {
+  font-size: 34px;
+  margin-bottom: 25px;
+}
+
+.product-description {
+  font-size: 18px;
+  line-height: 1.7;
+  margin-bottom: 25px;
+}
+
+/* GALERIA DO LADO */
+.product-gallery {
+  display: flex;
+  gap: 11px;
+  margin-bottom: 60px;
+}
+
+.product-gallery img {
+  width: 350px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.product-detail .product-price {
+  margin-left: 140px;
+  font-size: 36px;
+  font-weight: bold;
+  color: #2438ec;
+  margin-bottom: 30px;
+  transform: translateX(40px); 
+}
+
+.buy-wrapper {
+ margin-left: 130px;
+ margin-top: 50px;
+ 
+}
+ 
+.buy-button {
+ 
+  padding: 16px 70px;
+  font-size: 22px;
+  font-weight: 900;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  background: radial-gradient(circle at top, #ff5a5a, #c81d1d);
+  color: white;
+  border: 3px solid #7a0c0c;
+  border-radius: 999px;
+  cursor: pointer;
+  box-shadow: 0 6px 0 #7a0c0c, 0 10px 20px rgba(0,0,0,0.3);
+  transition: transform 0.1s ease, box-shadow 0.1s ease;
+}
+
+.buy-button:hover {
+  filter: brightness(1.1);
+}
+
+.buy-button:active {
+  transform: translateY(5px);
+  box-shadow: 0 2px 0 #7a0c0c, 0 5px 10px rgba(0,0,0,0.2);
+}
+
+.detail-meta {
+  display: flex;
+  flex-direction: column; 
+  gap: 38px;
+  margin-top: 16px;
+  margin-bottom: 32px;
+}
+
+/* PLATAFORMA */
+.detail-platform {
+  font-size: 24px;
+  font-weight: 600;
+  color: #1e40af;
+}
+
+/* GÊNERO */
+.detail-genre {
+  font-size: 24px;
+  font-weight: 600;
+  color: #dbdde0;
+}
+
+/* AVALIAÇÃO */
+.detail-rating {
+  font-size: 24px;
+  font-weight:600;
+  color: #92400e;
+}
+
+.detail-image-wrapper {
+  position: relative;
+}
+
+.back-button {
+  padding: 9px 15px;
+  font-size: 22px;
+  font-weight: 900;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  /* Gradiente em tons de cinza/grafite para diferenciar do botão de compra */
+  background: radial-gradient(circle at top, #666666, #333333);
+  color: white;
+  /* Borda e sombra mais escuras para manter o efeito 3D */
+  border: 3px solid #1a1a1a;
+  border-radius: 999px;
+  cursor: pointer;
+  box-shadow: 0 6px 0 #1a1a1a, 0 10px 20px rgba(0,0,0,0.3);
+  transition: transform 0.1s ease, box-shadow 0.1s ease;
+  display: inline-block;
+  text-decoration: none;
+  text-align: center;
+  margin-left: -100px; 
+
+
+}
+
+
+.back-button:hover {
+  filter: brightness(1.2);
+}
+
+.back-button:active {
+  transform: translateY(5px);
+  box-shadow: 0 2px 0 #1a1a1a, 0 5px 10px rgba(0,0,0,0.2);
+}
+
+.detail-genre.quantity-inline {
+  display: flex;
+  align-items: center;
+  position: relative;
+}
+
+/* QUANTIFICADOR */
+.quantity-selector-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+
+  margin-top: -95px;
+
+  /* JOGA PARA A DIREITA */
+  justify-content: flex-end;
+}
+
+
+.qty-triangle {
+  width: 60px;
+  height: 60px;
+  border: none;
+  cursor: pointer;
+  background: radial-gradient(circle at top, #666666, #333333);
+  color: white;
+  font-size: 24px;
+  font-weight: 900;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.1s ease;
+  /* O segredo do formato: */
+  clip-path: polygon(0% 0%, 100% 0%, 100% 100%, 0% 100%);
+  /* Base quadrada */
+}
+
+/* Triângulo para a Esquerda (Menos) */
+.qty-triangle.minus {
+  clip-path: polygon(100% 0, 100% 100%, 0% 50%);
+  padding-left: 15px;
+  /* Ajuste para o ícone não ficar no bico */
+}
+
+/* Triângulo para a Direita (Mais) */
+.qty-triangle.plus {
+  clip-path: polygon(0 0, 0 100%, 100% 50%);
+  padding-right: 15px;
+  /* Ajuste para o ícone não ficar no bico */
+}
+
+/* Efeito de clique */
+.qty-triangle:active {
+  transform: scale(0.9);
+  filter: brightness(1.2);
+}
+
+/* Estilo do número central */
+.qty-display-center {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.qty-subtext {
+  font-size: 12px;
+  font-weight: 800;
+  text-transform: uppercase;
+  color: #666;
+}
+
+/* Container que agrupa Estrela e Select */
+.rating-platform-container {
+  display: flex;
+  align-items: center; /* Alinha verticalmente no meio */
+  gap: 15px;           /* Espaço entre a estrela e o seletor */
+  margin-top: 10px;
+}
+
+.platform-select {
+  padding: 5px 10px;
+  background-color: #222; /* Cor de fundo retro */
+  color: #fff;
+  border: 2px solid #555;
+  border-radius: 4px;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.platform-select:focus {
+  border-color: #00ffff; /* Cor de destaque ao clicar */
+  outline: none;
+}
+
+.quantity-console {
+  position: absolute;
+  right: 200px;
+  top: 420px;
+}
+
+.price-console {
+  position: absolute;
+  right: 895px;
+  top: 450px;
+}
+
+.buy-console {
+  position: absolute;
+  right: 800px;
+  top: 520px;
+}

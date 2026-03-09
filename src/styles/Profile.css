@@ -1,0 +1,103 @@
+.perfil-page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  padding: 40px 50px;
+}
+
+.perfil-card {
+  background: #ffffff;
+  color: #000000;
+  width: 100%;
+  max-width: 1100px;
+  padding: 50px;
+  border-radius: 0; /* RETÂNGULO PONTUDO */
+  border: 1px solid #000000;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+
+.perfil-title {
+  font-size: 32px;
+  margin-bottom: 40px;
+  text-align: center;
+}
+
+.perfil-section {
+  margin-bottom: 40px;
+}
+
+.perfil-section h3 {
+  font-size: 22px;
+  margin-bottom: 20px;
+  border-bottom: 1px solid #07080a;
+  padding-bottom: 10px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  margin-bottom: 8px;
+  font-size: 14px;
+  color: #000000;
+}
+
+.form-group input {
+  padding: 14px;
+  border-radius: 10px;
+  border: 2px solid #9ca3af; /* 👈 BORDA SEMPRE VISÍVEL */
+  font-size: 16px;
+  outline: none;
+  background: #fff;
+  transition: border 0.2s, box-shadow 0.2s;
+}
+
+
+.form-row {
+  display: flex;
+  gap: 20px;
+}
+
+.checkbox-group {
+  display: flex;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.perfil-button {
+  width: 100%;
+  margin-top: 30px;
+  padding: 16px;
+  font-size: 18px;
+  border-radius: 12px;
+  border: none;
+  background: #2563eb;
+  color: rgb(255, 255, 255);
+  cursor: pointer;
+
+}
+
+.perfil-button:hover {
+  filter: brightness(0.85); 
+}
+
+.perfil-button:active {
+  /* Mantém o efeito de clique que você já tinha */
+  transform: translateY(5px);
+  box-shadow: 0 2px 0 #7a0c0c, 0 5px 10px rgba(0,0,0,0.2);
+  /* Dica: escurecer ainda mais no clique dá um efeito bem realista */
+  filter: brightness(0.7);
+}
+
+.profile-link {
+  color: white;
+  cursor: pointer;
+  text-decoration: none;
+  font-size: inherit;
+  margin-top:-2px;
+}
+
