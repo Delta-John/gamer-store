@@ -2,8 +2,8 @@
 
 Projeto de e-commerce gamer desenvolvido com React.  
 Possui listagem de jogos e consoles, filtros dinâmicos, navegação por rotas e layout responsivo com estilo retrô.
-
----
+Projeto desenvolvido apenas para fins educacionais e de portfólio.
+Imagens e nomes de jogos pertencem aos seus respectivos proprietários.
 
 ## Tecnologias utilizadas
 
@@ -13,8 +13,6 @@ Possui listagem de jogos e consoles, filtros dinâmicos, navegação por rotas e
 - CSS3
 - Vite
 - SessionStorage
-
----
 
 ## Funcionalidades
 
