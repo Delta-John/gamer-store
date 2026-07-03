@@ -1,31 +1,31 @@
 # Retro Game Store
 
-Projeto de e-commerce gamer desenvolvido com React.  
-Possui listagem de jogos e consoles, filtros dinâmicos, navegação por rotas e layout responsivo com estilo retrô.
-Projeto desenvolvido apenas para fins educacionais e de portfólio.
-Imagens e nomes de jogos pertencem aos seus respectivos proprietários.
+Projeto de e-commerce gamer desenvolvido com React, com visual retrô inspirado em lojas de jogos clássicos.
 
-## Tecnologias utilizadas
 
-- React
-- React Router DOM
-- JavaScript (ES6+)
-- CSS3
-- Vite
-- SessionStorage
+## Sobre o Projeto
+
+Loja virtual de mídia física focada em jogos e consoles retrô. Desenvolvido para praticar arquitetura de componentes, navegação com React Router e gerenciamento de estado no front-end.
+
+## Tecnologias Utilizadas
+
+- **React** + **Vite**
+- **React Router DOM**
+- **JavaScript (ES6+)**
+- **CSS3** (estilo retrô)
+- **SessionStorage** (carrinho)
 
 ## Funcionalidades
 
 - ✅ Listagem de jogos e consoles
-- ✅ Filtros por:
-  - Plataforma
-  - Gênero
-  - Avaliação
+- ✅ Filtros dinâmicos por Plataforma, Gênero e Avaliação
 - ✅ Página de detalhes do produto
-- ✅ Sistema de normalização de filtros
-- ✅ Navegação dinâmica com React Router
+- ✅ Sistema de carrinho de compras
+- ✅ Navegação entre páginas com React Router
+- ✅ Layout responsivo
+- ✅ Normalização de filtros
 
-## Como rodar o projeto
+## Como Rodar o Projeto
 
 npm install
 npm run dev
